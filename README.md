@@ -3,7 +3,7 @@
 An offline-first emergency reporting and response-support prototype for Oman.
 Final-year project, Department of Computer Science, Sultan Qaboos University.
 
-Team: Abdallah Ahmed Al-Muaini, Waleed Shuwain Alsalehi, and Omer Abdulwahad Ahmed Al Balushi.
+Team: Abdallah Ahmed Al-Muaini, Waleed Alsalehi, and Omer Abdulwahad Ahmed Al Balushi.
 Supervisor: Dr. Hala Mulki.
 
 A citizen taps one hazard icon; the app captures GPS, timestamp and battery
