@@ -1,0 +1,20 @@
+{
+  "name": "sahm",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "db:migrate": "pnpm --filter @sahm/db migrate",
+    "dev:api": "pnpm --filter @sahm/api dev",
+    "dev:responder": "pnpm --filter @sahm/responder dev",
+    "create-responder": "pnpm --filter @sahm/api create-responder",
+    "test": "pnpm --filter @sahm/api test",
+    "build": "pnpm --filter @sahm/api-zod --filter @sahm/api --filter @sahm/responder -r build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "pnpm": {
+    "overrides": {
+      "body-parser": "1.20.9",
+      "qs": "6.16.2"
+    }
+  }
+}

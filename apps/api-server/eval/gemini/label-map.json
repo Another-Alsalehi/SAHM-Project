@@ -1,0 +1,9 @@
+{
+  "flooding": "flooding",
+  "fire": "fire",
+  "injury": "injury",
+  "trapped": "trapped",
+  "danger": "danger",
+  "collapse": "collapse",
+  "none": "none"
+}

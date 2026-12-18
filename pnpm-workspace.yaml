@@ -1,0 +1,6 @@
+packages:
+  - apps/api-server
+  - apps/responder
+  - packages/*
+# apps/mobile is intentionally NOT part of the workspace: Expo/Metro is
+# most reliable with its own npm install. See apps/mobile/README.md.

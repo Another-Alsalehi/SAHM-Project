@@ -1,0 +1,31 @@
+import { Router, type IRouter } from "express";
+import authRouter from "./auth";
+import clustersRouter from "./clusters";
+import dashboardRouter from "./dashboard";
+import disastersRouter from "./disasters";
+import healthRouter from "./health";
+import mapNotesRouter from "./map-notes";
+import reportsRouter from "./reports";
+import roadRouteRouter from "./road-route";
+import rainMapsRouter from "./rain-maps";
+import fuelStationsRouter from "./fuel-stations";
+import wadisRouter from "./wadis";
+import weatherOutlookRouter from "./weather-outlook";
+import tilesRouter from "./tiles";
+
+const router: IRouter = Router();
+router.use(healthRouter);
+router.use(tilesRouter);
+router.use(authRouter);
+router.use(reportsRouter);
+router.use(clustersRouter);
+router.use(dashboardRouter);
+router.use(disastersRouter);
+router.use(mapNotesRouter);
+router.use(roadRouteRouter);
+router.use(wadisRouter);
+router.use(fuelStationsRouter);
+router.use(rainMapsRouter);
+router.use(weatherOutlookRouter);
+
+export default router;

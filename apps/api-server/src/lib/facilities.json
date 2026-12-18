@@ -1,0 +1,1892 @@
+[
+ {
+  "name": "PODC fire station",
+  "kind": "civil-defence",
+  "latitude": 19.6623848,
+  "longitude": 57.72475
+ },
+ {
+  "name": "الدفاع المدني والاسعاف هيما",
+  "kind": "civil-defence",
+  "latitude": 19.9588897,
+  "longitude": 56.2804866
+ },
+ {
+  "name": "قيادة الشرطة بشمال الشرقية",
+  "kind": "police",
+  "latitude": 22.701792,
+  "longitude": 58.5449856
+ },
+ {
+  "name": "الدفاع المدني بمطار صلالة",
+  "kind": "civil-defence",
+  "latitude": 17.0439528,
+  "longitude": 54.0853458
+ },
+ {
+  "name": "مركز الدفاع المدني والاسعاف بخصب",
+  "kind": "civil-defence",
+  "latitude": 26.2090544,
+  "longitude": 56.2436772
+ },
+ {
+  "name": "الهيئة العامة للدفاع المدني بقريات",
+  "kind": "civil-defence",
+  "latitude": 23.1485442,
+  "longitude": 58.9688527
+ },
+ {
+  "name": "مركز صومرة الصحي",
+  "kind": "hospital",
+  "latitude": 23.0783952,
+  "longitude": 58.1296514
+ },
+ {
+  "name": "مركز وادي السجتن الصحي",
+  "kind": "hospital",
+  "latitude": 23.2852483,
+  "longitude": 57.3296656
+ },
+ {
+  "name": "مركز مقنيات الصحي",
+  "kind": "hospital",
+  "latitude": 23.3782065,
+  "longitude": 56.8697176
+ },
+ {
+  "name": "مركز الرازي الصحي",
+  "kind": "hospital",
+  "latitude": 23.4453206,
+  "longitude": 57.1129072
+ },
+ {
+  "name": "مركز المصنعة الصحي",
+  "kind": "hospital",
+  "latitude": 23.7574683,
+  "longitude": 57.6480074
+ },
+ {
+  "name": "مركز كهنات الصحي",
+  "kind": "hospital",
+  "latitude": 23.541637,
+  "longitude": 56.7619167
+ },
+ {
+  "name": "مركز ضنك الصحي",
+  "kind": "hospital",
+  "latitude": 23.5640513,
+  "longitude": 56.2543834
+ },
+ {
+  "name": "مستشفى ابراء المرجعي",
+  "kind": "hospital",
+  "latitude": 22.6627926,
+  "longitude": 58.5907786
+ },
+ {
+  "name": "Masirah Hospital",
+  "kind": "hospital",
+  "latitude": 20.5876868,
+  "longitude": 58.8487535
+ },
+ {
+  "name": "مركز الدهاريز الصحي",
+  "kind": "hospital",
+  "latitude": 17.0230533,
+  "longitude": 54.1732189
+ },
+ {
+  "name": "مركز السعادة الصحي",
+  "kind": "hospital",
+  "latitude": 17.0518138,
+  "longitude": 54.1580745
+ },
+ {
+  "name": "مركز يتي الصحي",
+  "kind": "hospital",
+  "latitude": 23.506426,
+  "longitude": 58.6614808
+ },
+ {
+  "name": "مركز الأنصب الصحي",
+  "kind": "hospital",
+  "latitude": 23.5347547,
+  "longitude": 58.3517008
+ },
+ {
+  "name": "مجمع الديوان الصحي",
+  "kind": "hospital",
+  "latitude": 23.58462,
+  "longitude": 58.3532399
+ },
+ {
+  "name": "الدفاع المدني بولاية نزوى",
+  "kind": "civil-defence",
+  "latitude": 22.86284081072701,
+  "longitude": 57.53984273039201
+ },
+ {
+  "name": "Jabel Akdhar Police Check Point",
+  "kind": "police",
+  "latitude": 22.9606413,
+  "longitude": 57.6780251
+ },
+ {
+  "name": "مركز شرطة وادي صاع",
+  "kind": "police",
+  "latitude": 24.052692389414727,
+  "longitude": 56.06667948025834
+ },
+ {
+  "name": "مركز شرطة ينقل",
+  "kind": "police",
+  "latitude": 23.577350852623507,
+  "longitude": 56.57417626030332
+ },
+ {
+  "name": "مركز شرطة الفتح",
+  "kind": "police",
+  "latitude": 23.7664705,
+  "longitude": 56.1917131
+ },
+ {
+  "name": "مركز شرطة الدقم",
+  "kind": "police",
+  "latitude": 19.52874501416686,
+  "longitude": 57.62885253439955
+ },
+ {
+  "name": "مركز شرطة السحمة",
+  "kind": "police",
+  "latitude": 20.4133524,
+  "longitude": 56.2584423
+ },
+ {
+  "name": "مركز شرطة جعلان بني بوعلي, جنوب الشرقية, عمان",
+  "kind": "police",
+  "latitude": 22.0114179,
+  "longitude": 59.3911085
+ },
+ {
+  "name": "مركز شرطة ولاية طاقة الجديد",
+  "kind": "police",
+  "latitude": 17.0387084,
+  "longitude": 54.3482173
+ },
+ {
+  "name": "مركز شرطة سدح",
+  "kind": "police",
+  "latitude": 17.0525539,
+  "longitude": 55.0713595
+ },
+ {
+  "name": "مركز شرطة مرمول",
+  "kind": "police",
+  "latitude": 18.1419179,
+  "longitude": 55.1926212
+ },
+ {
+  "name": "مركز شرطة العذيبة",
+  "kind": "police",
+  "latitude": 23.5566924,
+  "longitude": 58.3329714
+ },
+ {
+  "name": "مركز أمن ميناء السلطان قابوس",
+  "kind": "police",
+  "latitude": 23.6270014,
+  "longitude": 58.561184
+ },
+ {
+  "name": "مركز الدفاع المدني والإسعاف دبا",
+  "kind": "civil-defence",
+  "latitude": 25.615602494119447,
+  "longitude": 56.23667877839865
+ },
+ {
+  "name": "مركز شرطة هيما",
+  "kind": "police",
+  "latitude": 21.32010306655094,
+  "longitude": 57.09500505954499
+ },
+ {
+  "name": "North Fire Station",
+  "kind": "civil-defence",
+  "latitude": 23.6038323,
+  "longitude": 58.2754115
+ },
+ {
+  "name": "South Fire Station",
+  "kind": "civil-defence",
+  "latitude": 23.5881705,
+  "longitude": 58.2870822
+ },
+ {
+  "name": "الدفاع المدني",
+  "kind": "civil-defence",
+  "latitude": 23.6504096,
+  "longitude": 58.1748856
+ },
+ {
+  "name": "الدفاع المدني",
+  "kind": "civil-defence",
+  "latitude": 24.2511076,
+  "longitude": 55.8125194
+ },
+ {
+  "name": "محطة الاطفاء",
+  "kind": "civil-defence",
+  "latitude": 22.8338634,
+  "longitude": 55.3259348
+ },
+ {
+  "name": "مركز إسعاف عبري",
+  "kind": "civil-defence",
+  "latitude": 23.2114805,
+  "longitude": 56.4856878
+ },
+ {
+  "name": "هيئة الدفاع المدني و الإسعاف السويق",
+  "kind": "civil-defence",
+  "latitude": 23.8210008,
+  "longitude": 57.4238958
+ },
+ {
+  "name": "AdLife Hospital",
+  "kind": "hospital",
+  "latitude": 23.4840338,
+  "longitude": 58.4983379
+ },
+ {
+  "name": "Al Raazi Hospital",
+  "kind": "hospital",
+  "latitude": 17.0175171,
+  "longitude": 54.0991147
+ },
+ {
+  "name": "Al Raffah",
+  "kind": "hospital",
+  "latitude": 24.3507498,
+  "longitude": 56.7336249
+ },
+ {
+  "name": "Amazon Medical Complex LLC",
+  "kind": "hospital",
+  "latitude": 23.5733544,
+  "longitude": 58.3817013
+ },
+ {
+  "name": "Badr al saama",
+  "kind": "hospital",
+  "latitude": 17.0106142,
+  "longitude": 54.0837153
+ },
+ {
+  "name": "Directorate General of Health Services Governorate of Muscat",
+  "kind": "hospital",
+  "latitude": 23.6127047,
+  "longitude": 58.5462872
+ },
+ {
+  "name": "Free medical",
+  "kind": "hospital",
+  "latitude": 23.6145607,
+  "longitude": 58.5478768
+ },
+ {
+  "name": "Haima Hospital",
+  "kind": "hospital",
+  "latitude": 19.959776,
+  "longitude": 56.2846979
+ },
+ {
+  "name": "Ibri Hospital",
+  "kind": "hospital",
+  "latitude": 23.230132,
+  "longitude": 56.4271386
+ },
+ {
+  "name": "JAALAN B B ALI HOSPITAL",
+  "kind": "hospital",
+  "latitude": 22.01747,
+  "longitude": 59.3287138
+ },
+ {
+  "name": "Jalan Bani Bu Hassan Hospital",
+  "kind": "hospital",
+  "latitude": 22.1249925,
+  "longitude": 59.2507092
+ },
+ {
+  "name": "Medical City Hospital for Military and Security Services",
+  "kind": "hospital",
+  "latitude": 23.5488379,
+  "longitude": 58.2988922
+ },
+ {
+  "name": "Mirbat Hospital",
+  "kind": "hospital",
+  "latitude": 16.9975046,
+  "longitude": 54.7028042
+ },
+ {
+  "name": "N Alkhuwair",
+  "kind": "hospital",
+  "latitude": 23.593879,
+  "longitude": 58.426902
+ },
+ {
+  "name": "National Endocrine and Diabetic Center",
+  "kind": "hospital",
+  "latitude": 23.5735602,
+  "longitude": 58.3863923
+ },
+ {
+  "name": "National Genetics Center",
+  "kind": "hospital",
+  "latitude": 23.5737396,
+  "longitude": 58.3854787
+ },
+ {
+  "name": "Rumana place",
+  "kind": "hospital",
+  "latitude": 17.0172271,
+  "longitude": 54.0824165
+ },
+ {
+  "name": "Starcare",
+  "kind": "hospital",
+  "latitude": 23.6044338,
+  "longitude": 58.2478854
+ },
+ {
+  "name": "al raazi",
+  "kind": "hospital",
+  "latitude": 17.0140798,
+  "longitude": 54.0914307
+ },
+ {
+  "name": "sultan medicals",
+  "kind": "hospital",
+  "latitude": 23.5928547,
+  "longitude": 58.4229735
+ },
+ {
+  "name": "الرفاعة",
+  "kind": "hospital",
+  "latitude": 24.3377983,
+  "longitude": 56.7345046
+ },
+ {
+  "name": "المركز الدولي التخصصي لأمراض القلب و الأوعية",
+  "kind": "hospital",
+  "latitude": 23.5997953,
+  "longitude": 58.3789083
+ },
+ {
+  "name": "المركز الطبي الأزرق",
+  "kind": "hospital",
+  "latitude": 23.6008388,
+  "longitude": 58.2166052
+ },
+ {
+  "name": "المركز الطبي الإيراني أمراض جلدية",
+  "kind": "hospital",
+  "latitude": 23.602444,
+  "longitude": 58.3672568
+ },
+ {
+  "name": "المستشفى السلطاني",
+  "kind": "hospital",
+  "latitude": 23.5756539,
+  "longitude": 58.3880569
+ },
+ {
+  "name": "مجمع أزاهار الطبي",
+  "kind": "hospital",
+  "latitude": 23.6075528,
+  "longitude": 58.2328022
+ },
+ {
+  "name": "مجمع السويق الصحي",
+  "kind": "hospital",
+  "latitude": 23.8173573,
+  "longitude": 57.4230879
+ },
+ {
+  "name": "مجمع العائلة الخاص",
+  "kind": "hospital",
+  "latitude": 23.974074,
+  "longitude": 57.0877423
+ },
+ {
+  "name": "مجمع العوافي الطبي",
+  "kind": "hospital",
+  "latitude": 23.4470221,
+  "longitude": 57.4325133
+ },
+ {
+  "name": "مجمع المصنعة الصحي الملدة",
+  "kind": "hospital",
+  "latitude": 23.7573733,
+  "longitude": 57.5770188
+ },
+ {
+  "name": "مجمع بوشر الصحي",
+  "kind": "hospital",
+  "latitude": 23.5728144,
+  "longitude": 58.3892029
+ },
+ {
+  "name": "مجمع جنى الطبي",
+  "kind": "hospital",
+  "latitude": 22.9185597,
+  "longitude": 57.66543
+ },
+ {
+  "name": "مجمع صحم الصحي",
+  "kind": "hospital",
+  "latitude": 24.1385236,
+  "longitude": 56.872183
+ },
+ {
+  "name": "مجمع صحي إزكي",
+  "kind": "hospital",
+  "latitude": 22.9297308,
+  "longitude": 57.7775258
+ },
+ {
+  "name": "مجمع فخريه الطبي",
+  "kind": "hospital",
+  "latitude": 24.320176,
+  "longitude": 56.7546911
+ },
+ {
+  "name": "مجمع ليا الطبي",
+  "kind": "hospital",
+  "latitude": 17.0512637,
+  "longitude": 54.1524906
+ },
+ {
+  "name": "مجمع نبض الحياة الطبي",
+  "kind": "hospital",
+  "latitude": 23.7436509,
+  "longitude": 57.6307183
+ },
+ {
+  "name": "مركز ابراء الصحي",
+  "kind": "hospital",
+  "latitude": 22.6920999,
+  "longitude": 58.5461521
+ },
+ {
+  "name": "مركز الحياة العالمي الطبي",
+  "kind": "hospital",
+  "latitude": 22.8743662,
+  "longitude": 57.5312763
+ },
+ {
+  "name": "مركز الدهاريز الصحي",
+  "kind": "hospital",
+  "latitude": 17.0235069,
+  "longitude": 54.1710785
+ },
+ {
+  "name": "مركز الريم الطبي",
+  "kind": "hospital",
+  "latitude": 23.5956825,
+  "longitude": 58.3491676
+ },
+ {
+  "name": "مركز السلطان قابوس المتكامل لعلاج وبحوث أمراض السرطان",
+  "kind": "hospital",
+  "latitude": 23.5813939,
+  "longitude": 58.1772886
+ },
+ {
+  "name": "مركز الشريسه الصحي",
+  "kind": "hospital",
+  "latitude": 23.8444017,
+  "longitude": 57.4482295
+ },
+ {
+  "name": "مركز الصحي قصبية الحواسنة",
+  "kind": "hospital",
+  "latitude": 24.0132319,
+  "longitude": 57.0628126
+ },
+ {
+  "name": "مركز الغويصه الصحي",
+  "kind": "hospital",
+  "latitude": 24.1858997,
+  "longitude": 56.8585542
+ },
+ {
+  "name": "مركز المصنعة الصحي الشعيبه",
+  "kind": "hospital",
+  "latitude": 23.7576449,
+  "longitude": 57.6477044
+ },
+ {
+  "name": "مركز الوطية الصحي",
+  "kind": "hospital",
+  "latitude": 23.6120114,
+  "longitude": 58.5133567
+ },
+ {
+  "name": "مركز بهلا الصحي",
+  "kind": "hospital",
+  "latitude": 23.016873,
+  "longitude": 57.3262324
+ },
+ {
+  "name": "مركز حفيت صحي",
+  "kind": "hospital",
+  "latitude": 24.050713,
+  "longitude": 56.9729837
+ },
+ {
+  "name": "مركز حي السلام الصحبي",
+  "kind": "hospital",
+  "latitude": 23.6413407,
+  "longitude": 58.09273
+ },
+ {
+  "name": "مركز دماء الصحي",
+  "kind": "hospital",
+  "latitude": 22.9845341,
+  "longitude": 58.5029837
+ },
+ {
+  "name": "مركز ذهبون الصحي",
+  "kind": "hospital",
+  "latitude": 17.5918338,
+  "longitude": 54.3390791
+ },
+ {
+  "name": "مركز صحار الصحي",
+  "kind": "hospital",
+  "latitude": 24.3457067,
+  "longitude": 56.7340983
+ },
+ {
+  "name": "مركز صحي ولاية العوابي",
+  "kind": "hospital",
+  "latitude": 23.3125612,
+  "longitude": 57.5397141
+ },
+ {
+  "name": "مركز صراب الصحي",
+  "kind": "hospital",
+  "latitude": 20.2010875,
+  "longitude": 57.8084075
+ },
+ {
+  "name": "مركز عوقد الصحي",
+  "kind": "hospital",
+  "latitude": 17.0206821,
+  "longitude": 54.0325042
+ },
+ {
+  "name": "مركز فنجا الصحي",
+  "kind": "hospital",
+  "latitude": 23.4682001,
+  "longitude": 58.1104442
+ },
+ {
+  "name": "مركز قشن الطبي",
+  "kind": "hospital",
+  "latitude": 23.4524983,
+  "longitude": 57.4334811
+ },
+ {
+  "name": "مركز قمر للامراض الجلدية وزراعة الشعر",
+  "kind": "hospital",
+  "latitude": 23.5974607,
+  "longitude": 58.3986756
+ },
+ {
+  "name": "مركز مقشن الصحي",
+  "kind": "hospital",
+  "latitude": 19.5652371,
+  "longitude": 54.8901467
+ },
+ {
+  "name": "مركز ودام الصحي",
+  "kind": "hospital",
+  "latitude": 23.7936592,
+  "longitude": 57.5527879
+ },
+ {
+  "name": "مستشفى",
+  "kind": "hospital",
+  "latitude": 22.6865014,
+  "longitude": 58.5330074
+ },
+ {
+  "name": "مستشفى إبن سينا",
+  "kind": "hospital",
+  "latitude": 23.4880479,
+  "longitude": 58.5036367
+ },
+ {
+  "name": "مستشفى إزكي",
+  "kind": "hospital",
+  "latitude": 22.9298675,
+  "longitude": 57.7780269
+ },
+ {
+  "name": "مستشفى ابولو الحيل",
+  "kind": "hospital",
+  "latitude": 23.6381723,
+  "longitude": 58.2279177
+ },
+ {
+  "name": "مستشفى البريمي",
+  "kind": "hospital",
+  "latitude": 24.2522692,
+  "longitude": 55.8042059
+ },
+ {
+  "name": "مستشفى الخليج التخصصي",
+  "kind": "hospital",
+  "latitude": 23.6074599,
+  "longitude": 58.5130059
+ },
+ {
+  "name": "مستشفى الرحمة",
+  "kind": "hospital",
+  "latitude": 23.5796269,
+  "longitude": 58.5693881
+ },
+ {
+  "name": "مستشفى الرستاق",
+  "kind": "hospital",
+  "latitude": 23.4830602,
+  "longitude": 57.4579906
+ },
+ {
+  "name": "مستشفى السلطان قابوس صلاله",
+  "kind": "hospital",
+  "latitude": 17.007242,
+  "longitude": 54.0527575
+ },
+ {
+  "name": "مستشفى السويق قيد الإنشاء",
+  "kind": "hospital",
+  "latitude": 23.8158648,
+  "longitude": 57.4229701
+ },
+ {
+  "name": "مستشفى الشرطة الجديد",
+  "kind": "hospital",
+  "latitude": 23.5475925,
+  "longitude": 58.2959619
+ },
+ {
+  "name": "مستشفى القوات المسلحة",
+  "kind": "hospital",
+  "latitude": 23.5737067,
+  "longitude": 58.2072481
+ },
+ {
+  "name": "مستشفى المسرة",
+  "kind": "hospital",
+  "latitude": 23.3358901,
+  "longitude": 58.6013584
+ },
+ {
+  "name": "مستشفى النهضة",
+  "kind": "hospital",
+  "latitude": 23.5888374,
+  "longitude": 58.5326465
+ },
+ {
+  "name": "مستشفى ان ام سي",
+  "kind": "hospital",
+  "latitude": 23.5951297,
+  "longitude": 58.5536481
+ },
+ {
+  "name": "مستشفى بخا",
+  "kind": "hospital",
+  "latitude": 26.1422805,
+  "longitude": 56.1525774
+ },
+ {
+  "name": "مستشفى بدر السماء",
+  "kind": "hospital",
+  "latitude": 23.6544039,
+  "longitude": 58.2032213
+ },
+ {
+  "name": "مستشفى بدر السماء  - روي",
+  "kind": "hospital",
+  "latitude": 23.5948771,
+  "longitude": 58.5434834
+ },
+ {
+  "name": "مستشفى بدية",
+  "kind": "hospital",
+  "latitude": 22.4520689,
+  "longitude": 58.8024436
+ },
+ {
+  "name": "مستشفى برجيل",
+  "kind": "hospital",
+  "latitude": 23.5958984,
+  "longitude": 58.4187918
+ },
+ {
+  "name": "مستشفى جامعة السلطان قابوس",
+  "kind": "hospital",
+  "latitude": 23.5880887,
+  "longitude": 58.1707755
+ },
+ {
+  "name": "مستشفى خصب",
+  "kind": "hospital",
+  "latitude": 26.182441,
+  "longitude": 56.2521069
+ },
+ {
+  "name": "مستشفى خط الحياه",
+  "kind": "hospital",
+  "latitude": 24.4241002,
+  "longitude": 56.6130558
+ },
+ {
+  "name": "مستشفى خوله",
+  "kind": "hospital",
+  "latitude": 23.6117626,
+  "longitude": 58.5165454
+ },
+ {
+  "name": "مستشفى دبا",
+  "kind": "hospital",
+  "latitude": 25.6434856,
+  "longitude": 56.2495558
+ },
+ {
+  "name": "مستشفى سدح",
+  "kind": "hospital",
+  "latitude": 17.0509413,
+  "longitude": 55.0719734
+ },
+ {
+  "name": "مستشفى سمائل",
+  "kind": "hospital",
+  "latitude": 23.2928166,
+  "longitude": 57.9599836
+ },
+ {
+  "name": "مستشفى سناو",
+  "kind": "hospital",
+  "latitude": 22.4987881,
+  "longitude": 58.028857
+ },
+ {
+  "name": "مستشفى شرطة عمان السلطانية",
+  "kind": "hospital",
+  "latitude": 23.6057192,
+  "longitude": 58.482791
+ },
+ {
+  "name": "مستشفى صحار",
+  "kind": "hospital",
+  "latitude": 24.3259162,
+  "longitude": 56.6781713
+ },
+ {
+  "name": "مستشفى صحم القديم",
+  "kind": "hospital",
+  "latitude": 24.1393736,
+  "longitude": 56.8725571
+ },
+ {
+  "name": "مستشفى صور المركزي",
+  "kind": "hospital",
+  "latitude": 22.5097967,
+  "longitude": 59.4416147
+ },
+ {
+  "name": "مستشفى عمان الدولي",
+  "kind": "hospital",
+  "latitude": 23.586091,
+  "longitude": 58.3952678
+ },
+ {
+  "name": "مستشفى مسقط الخاص",
+  "kind": "hospital",
+  "latitude": 23.5497151,
+  "longitude": 58.3977424
+ },
+ {
+  "name": "مستشفى نزوى",
+  "kind": "hospital",
+  "latitude": 22.8550419,
+  "longitude": 57.5210989
+ },
+ {
+  "name": "مستشفى نزوى",
+  "kind": "hospital",
+  "latitude": 22.9516666,
+  "longitude": 57.5231936
+ },
+ {
+  "name": "مستشفى نهضة مجان",
+  "kind": "hospital",
+  "latitude": 23.4722662,
+  "longitude": 58.4835187
+ },
+ {
+  "name": "مستشفى وادي الحيملي",
+  "kind": "hospital",
+  "latitude": 23.5871975,
+  "longitude": 57.2290314
+ },
+ {
+  "name": "مستشفى وادي بني غافر",
+  "kind": "hospital",
+  "latitude": 23.4241168,
+  "longitude": 57.2942693
+ },
+ {
+  "name": "مستشفى ينقل",
+  "kind": "hospital",
+  "latitude": 23.5899786,
+  "longitude": 56.546166
+ },
+ {
+  "name": "مستشفي الحياة الدولية",
+  "kind": "hospital",
+  "latitude": 23.5897482,
+  "longitude": 58.4070601
+ },
+ {
+  "name": "مستشفي السلطاني",
+  "kind": "hospital",
+  "latitude": 23.5762996,
+  "longitude": 58.3872889
+ },
+ {
+  "name": "مستشفي طاقة",
+  "kind": "hospital",
+  "latitude": 17.0406797,
+  "longitude": 54.4009712
+ },
+ {
+  "name": "وزارة الصحة مركز وادي بي حوف الصحي",
+  "kind": "hospital",
+  "latitude": 23.2709792,
+  "longitude": 57.4484717
+ },
+ {
+  "name": "Al Khatam Police Station",
+  "kind": "police",
+  "latitude": 24.2174086,
+  "longitude": 55.9682286
+ },
+ {
+  "name": "Army Check Point",
+  "kind": "police",
+  "latitude": 16.8285322,
+  "longitude": 53.656697
+ },
+ {
+  "name": "Dhank Police",
+  "kind": "police",
+  "latitude": 23.5475717,
+  "longitude": 56.2446128
+ },
+ {
+  "name": "Dhofar Governorate Police Headquarter",
+  "kind": "police",
+  "latitude": 17.0704651,
+  "longitude": 54.1431513
+ },
+ {
+  "name": "Fawaz Refrigeration & Air Conditioning",
+  "kind": "police",
+  "latitude": 23.5935481,
+  "longitude": 58.4033385
+ },
+ {
+  "name": "Hasik Police",
+  "kind": "police",
+  "latitude": 17.4350678,
+  "longitude": 55.2804434
+ },
+ {
+  "name": "Hatta Border Oman border control",
+  "kind": "police",
+  "latitude": 24.7847968,
+  "longitude": 56.2962601
+ },
+ {
+  "name": "Hayma Police Station",
+  "kind": "police",
+  "latitude": 19.9566218,
+  "longitude": 56.2787031
+ },
+ {
+  "name": "Hayma Police Station",
+  "kind": "police",
+  "latitude": 19.9573942,
+  "longitude": 56.2773173
+ },
+ {
+  "name": "Hiji Police",
+  "kind": "police",
+  "latitude": 20.7826008,
+  "longitude": 58.283196
+ },
+ {
+  "name": "Ibri Police Headquarters",
+  "kind": "police",
+  "latitude": 23.2763602,
+  "longitude": 56.3777682
+ },
+ {
+  "name": "Liwa STF",
+  "kind": "police",
+  "latitude": 24.45437,
+  "longitude": 56.5268832
+ },
+ {
+  "name": "Mahdah Police Station",
+  "kind": "police",
+  "latitude": 24.4572474,
+  "longitude": 55.9888112
+ },
+ {
+  "name": "Marmul ROP",
+  "kind": "police",
+  "latitude": 18.1423646,
+  "longitude": 55.1937669
+ },
+ {
+  "name": "Oman Border Control",
+  "kind": "police",
+  "latitude": 24.8269909,
+  "longitude": 55.9349794
+ },
+ {
+  "name": "Oman Immigration Police Container (Entry/Exit Stamp)",
+  "kind": "police",
+  "latitude": 24.9766586,
+  "longitude": 56.365753
+ },
+ {
+  "name": "Oman Police",
+  "kind": "police",
+  "latitude": 22.754934,
+  "longitude": 57.5615485
+ },
+ {
+  "name": "Oman Police",
+  "kind": "police",
+  "latitude": 24.7975464,
+  "longitude": 56.2286584
+ },
+ {
+  "name": "Police",
+  "kind": "police",
+  "latitude": 17.8412942,
+  "longitude": 52.6282421
+ },
+ {
+  "name": "Police Academy",
+  "kind": "police",
+  "latitude": 17.0703083,
+  "longitude": 54.1381249
+ },
+ {
+  "name": "Police Station Shinas",
+  "kind": "police",
+  "latitude": 24.7476826,
+  "longitude": 56.4275889
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 23.5957043,
+  "longitude": 58.4747374
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 24.2090398,
+  "longitude": 56.243514
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 24.2095958,
+  "longitude": 56.2766213
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 24.2161205,
+  "longitude": 56.171238
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 24.2307761,
+  "longitude": 56.3382637
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 24.2708732,
+  "longitude": 56.6494903
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 24.3402331,
+  "longitude": 56.5003498
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 24.34969,
+  "longitude": 56.5196592
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 24.5816662,
+  "longitude": 56.4488803
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 24.7924115,
+  "longitude": 56.3646816
+ },
+ {
+  "name": "ROP",
+  "kind": "police",
+  "latitude": 24.9240021,
+  "longitude": 56.3552438
+ },
+ {
+  "name": "ROP Parking",
+  "kind": "police",
+  "latitude": 20.9555934,
+  "longitude": 58.215405
+ },
+ {
+  "name": "Royal Court Affairs Security Unit",
+  "kind": "police",
+  "latitude": 17.0241404,
+  "longitude": 54.1519828
+ },
+ {
+  "name": "Royal Oman Police",
+  "kind": "police",
+  "latitude": 17.0231801,
+  "longitude": 54.0902456
+ },
+ {
+  "name": "Royal Oman Police",
+  "kind": "police",
+  "latitude": 22.5685706,
+  "longitude": 59.4470733
+ },
+ {
+  "name": "Royal Oman Police",
+  "kind": "police",
+  "latitude": 23.2072114,
+  "longitude": 58.9326673
+ },
+ {
+  "name": "Royal Oman Police Head Quarters",
+  "kind": "police",
+  "latitude": 22.5765352,
+  "longitude": 59.5246235
+ },
+ {
+  "name": "Royal Oman Police Mirbat",
+  "kind": "police",
+  "latitude": 17.0109215,
+  "longitude": 54.7019192
+ },
+ {
+  "name": "Royal Oman Police Special Task Force Unit",
+  "kind": "police",
+  "latitude": 23.5054994,
+  "longitude": 57.869414
+ },
+ {
+  "name": "Royal Omani Police",
+  "kind": "police",
+  "latitude": 23.0678363,
+  "longitude": 57.6467872
+ },
+ {
+  "name": "Salalah Police Station",
+  "kind": "police",
+  "latitude": 17.0214811,
+  "longitude": 54.089271
+ },
+ {
+  "name": "Sohar police station",
+  "kind": "police",
+  "latitude": 24.3408573,
+  "longitude": 56.6997734
+ },
+ {
+  "name": "Sultan Qaboos Academy for Police Sciences",
+  "kind": "police",
+  "latitude": 22.8961337,
+  "longitude": 57.4227771
+ },
+ {
+  "name": "Sur Police Station",
+  "kind": "police",
+  "latitude": 22.575163,
+  "longitude": 59.5273038
+ },
+ {
+  "name": "Wadi Almaawel  Police",
+  "kind": "police",
+  "latitude": 23.5328674,
+  "longitude": 57.8610105
+ },
+ {
+  "name": "passport",
+  "kind": "police",
+  "latitude": 23.5822525,
+  "longitude": 58.2861253
+ },
+ {
+  "name": "sleepezze",
+  "kind": "police",
+  "latitude": 23.55342,
+  "longitude": 58.219
+ },
+ {
+  "name": "أكاديمية شرطة السعاده",
+  "kind": "police",
+  "latitude": 17.0693086,
+  "longitude": 54.1383126
+ },
+ {
+  "name": "الأحوال المدنية",
+  "kind": "police",
+  "latitude": 22.7025436,
+  "longitude": 58.5450579
+ },
+ {
+  "name": "الأحوال المدنية",
+  "kind": "police",
+  "latitude": 23.5837353,
+  "longitude": 58.2854884
+ },
+ {
+  "name": "الإداره العامه للمرور صحار",
+  "kind": "police",
+  "latitude": 24.3423177,
+  "longitude": 56.7026326
+ },
+ {
+  "name": "الادارة العامة للمرور- السيب",
+  "kind": "police",
+  "latitude": 23.5858979,
+  "longitude": 58.3096915
+ },
+ {
+  "name": "السجن المركزي بسمائل",
+  "kind": "police",
+  "latitude": 23.2438771,
+  "longitude": 58.1370821
+ },
+ {
+  "name": "الشرطه",
+  "kind": "police",
+  "latitude": 23.5873528,
+  "longitude": 58.3152594
+ },
+ {
+  "name": "الشرطه عمان",
+  "kind": "police",
+  "latitude": 23.6010496,
+  "longitude": 58.4875762
+ },
+ {
+  "name": "القيادة العامة للشرطة",
+  "kind": "police",
+  "latitude": 23.6011758,
+  "longitude": 58.4805275
+ },
+ {
+  "name": "المدرة سمائل",
+  "kind": "police",
+  "latitude": 23.2942031,
+  "longitude": 57.9606169
+ },
+ {
+  "name": "الهيئة الوطنية للدفاع المدني والاسعاف بولاية المضيبي",
+  "kind": "police",
+  "latitude": 22.5740849,
+  "longitude": 58.1222685
+ },
+ {
+  "name": "خدمة المرور وفحص المركبات",
+  "kind": "police",
+  "latitude": 23.2065283,
+  "longitude": 58.9315381
+ },
+ {
+  "name": "شرطة شمال الباطنة إدارة التوقيف",
+  "kind": "police",
+  "latitude": 24.2495308,
+  "longitude": 56.6815249
+ },
+ {
+  "name": "شرطة عمان السلطانية الدقم",
+  "kind": "police",
+  "latitude": 19.5181226,
+  "longitude": 57.609983
+ },
+ {
+  "name": "شرطة وحدة المهام بولاية السويق",
+  "kind": "police",
+  "latitude": 23.7314772,
+  "longitude": 57.2191775
+ },
+ {
+  "name": "قسم شرطة خصب",
+  "kind": "police",
+  "latitude": 26.1272769,
+  "longitude": 56.2638324
+ },
+ {
+  "name": "قيادة شرطة أمن و منشآت النفط و الغاز مركز شرطة نمر",
+  "kind": "police",
+  "latitude": 18.5391465,
+  "longitude": 55.8383176
+ },
+ {
+  "name": "قيادة شرطة المهام الخاصه",
+  "kind": "police",
+  "latitude": 22.8898466,
+  "longitude": 57.6691671
+ },
+ {
+  "name": "قيادة شرطة شمال الباطنة بصحار",
+  "kind": "police",
+  "latitude": 24.3350903,
+  "longitude": 56.6910495
+ },
+ {
+  "name": "قيادة شرطة محافظة الداخلية",
+  "kind": "police",
+  "latitude": 22.9502468,
+  "longitude": 57.5245584
+ },
+ {
+  "name": "قيادة شرطة محافظة الداخليه",
+  "kind": "police",
+  "latitude": 22.8887705,
+  "longitude": 57.6292916
+ },
+ {
+  "name": "قيادة شرطة محافظة جنوب الباطنة",
+  "kind": "police",
+  "latitude": 23.3989714,
+  "longitude": 57.423382
+ },
+ {
+  "name": "قيادة شرطة محافظة شمال الباطنة",
+  "kind": "police",
+  "latitude": 24.3105354,
+  "longitude": 56.5992028
+ },
+ {
+  "name": "قيادة شرطة محافظة شمال الشرقية",
+  "kind": "police",
+  "latitude": 22.6491826,
+  "longitude": 58.5778205
+ },
+ {
+  "name": "قيادة شرطة محافظة شمال الشرقية",
+  "kind": "police",
+  "latitude": 22.6999125,
+  "longitude": 58.5465974
+ },
+ {
+  "name": "قيادة شرطة محافظة مسقط",
+  "kind": "police",
+  "latitude": 23.6138934,
+  "longitude": 58.4917449
+ },
+ {
+  "name": "مبنى إدارة التحريات",
+  "kind": "police",
+  "latitude": 23.5766464,
+  "longitude": 58.2893174
+ },
+ {
+  "name": "مركز الشرطة",
+  "kind": "police",
+  "latitude": 24.3443747,
+  "longitude": 56.7313317
+ },
+ {
+  "name": "مركز المرور بالمصنعه",
+  "kind": "police",
+  "latitude": 23.6982386,
+  "longitude": 57.5640569
+ },
+ {
+  "name": "مركز شرطة أدم القديم",
+  "kind": "police",
+  "latitude": 22.3951934,
+  "longitude": 57.5210144
+ },
+ {
+  "name": "مركز شرطة إزكي",
+  "kind": "police",
+  "latitude": 22.9055796,
+  "longitude": 57.7461162
+ },
+ {
+  "name": "مركز شرطة ابراء",
+  "kind": "police",
+  "latitude": 22.69991,
+  "longitude": 58.5465813
+ },
+ {
+  "name": "مركز شرطة ادم الجديد",
+  "kind": "police",
+  "latitude": 22.3660164,
+  "longitude": 57.5078992
+ },
+ {
+  "name": "مركز شرطة الأسود",
+  "kind": "police",
+  "latitude": 24.872898,
+  "longitude": 56.3088148
+ },
+ {
+  "name": "مركز شرطة الأشخرة",
+  "kind": "police",
+  "latitude": 21.7834013,
+  "longitude": 59.5114829
+ },
+ {
+  "name": "مركز شرطة البريمي",
+  "kind": "police",
+  "latitude": 24.2457572,
+  "longitude": 55.7740098
+ },
+ {
+  "name": "مركز شرطة البريمي",
+  "kind": "police",
+  "latitude": 24.2507463,
+  "longitude": 55.8097459
+ },
+ {
+  "name": "مركز شرطة الجازر",
+  "kind": "police",
+  "latitude": 18.5759826,
+  "longitude": 56.582163
+ },
+ {
+  "name": "مركز شرطة الجبل الأخضر",
+  "kind": "police",
+  "latitude": 23.0868061,
+  "longitude": 57.696338
+ },
+ {
+  "name": "مركز شرطة الحمراء",
+  "kind": "police",
+  "latitude": 23.1384323,
+  "longitude": 57.2281046
+ },
+ {
+  "name": "مركز شرطة الخابورة",
+  "kind": "police",
+  "latitude": 23.9683944,
+  "longitude": 57.0836126
+ },
+ {
+  "name": "مركز شرطة الخوض",
+  "kind": "police",
+  "latitude": 23.5724756,
+  "longitude": 58.1673081
+ },
+ {
+  "name": "مركز شرطة الدقم",
+  "kind": "police",
+  "latitude": 19.633894,
+  "longitude": 57.6417656
+ },
+ {
+  "name": "مركز شرطة الروضة",
+  "kind": "police",
+  "latitude": 24.8938656,
+  "longitude": 55.8699646
+ },
+ {
+  "name": "مركز شرطة السعادة",
+  "kind": "police",
+  "latitude": 17.0695835,
+  "longitude": 54.1440744
+ },
+ {
+  "name": "مركز شرطة السويق",
+  "kind": "police",
+  "latitude": 23.8197124,
+  "longitude": 57.4236481
+ },
+ {
+  "name": "مركز شرطة السويق",
+  "kind": "police",
+  "latitude": 23.8204833,
+  "longitude": 57.4259058
+ },
+ {
+  "name": "مركز شرطة السيب",
+  "kind": "police",
+  "latitude": 23.6847033,
+  "longitude": 58.175996
+ },
+ {
+  "name": "مركز شرطة العامرات",
+  "kind": "police",
+  "latitude": 23.4661175,
+  "longitude": 58.4904326
+ },
+ {
+  "name": "مركز شرطة العذيبة - الأحوال المدنية",
+  "kind": "police",
+  "latitude": 23.5843062,
+  "longitude": 58.2892604
+ },
+ {
+  "name": "مركز شرطة العوابي",
+  "kind": "police",
+  "latitude": 23.3202612,
+  "longitude": 57.5109945
+ },
+ {
+  "name": "مركز شرطة الكامل والوافي",
+  "kind": "police",
+  "latitude": 22.2218121,
+  "longitude": 59.196784
+ },
+ {
+  "name": "مركز شرطة الكامل والوافي",
+  "kind": "police",
+  "latitude": 22.2224808,
+  "longitude": 59.1957817
+ },
+ {
+  "name": "مركز شرطة المزيونة",
+  "kind": "police",
+  "latitude": 17.8403509,
+  "longitude": 52.6304067
+ },
+ {
+  "name": "مركز شرطة المصنعة",
+  "kind": "police",
+  "latitude": 23.6966569,
+  "longitude": 57.5633258
+ },
+ {
+  "name": "مركز شرطة المصنعة",
+  "kind": "police",
+  "latitude": 23.7755772,
+  "longitude": 57.6373798
+ },
+ {
+  "name": "مركز شرطة المضيبي",
+  "kind": "police",
+  "latitude": 22.6066506,
+  "longitude": 58.1261297
+ },
+ {
+  "name": "مركز شرطة المعبيلة",
+  "kind": "police",
+  "latitude": 23.6526432,
+  "longitude": 58.1761989
+ },
+ {
+  "name": "مركز شرطة الوجاجة",
+  "kind": "police",
+  "latitude": 24.7966532,
+  "longitude": 56.2281191
+ },
+ {
+  "name": "مركز شرطة الوطية",
+  "kind": "police",
+  "latitude": 23.6169427,
+  "longitude": 58.5199037
+ },
+ {
+  "name": "مركز شرطة بخا",
+  "kind": "police",
+  "latitude": 26.1429387,
+  "longitude": 56.1422081
+ },
+ {
+  "name": "مركز شرطة بدبد",
+  "kind": "police",
+  "latitude": 23.4654498,
+  "longitude": 58.1203876
+ },
+ {
+  "name": "مركز شرطة بدية",
+  "kind": "police",
+  "latitude": 22.4605767,
+  "longitude": 58.8001043
+ },
+ {
+  "name": "مركز شرطة بدية",
+  "kind": "police",
+  "latitude": 22.4718039,
+  "longitude": 58.8936486
+ },
+ {
+  "name": "مركز شرطة بركاء",
+  "kind": "police",
+  "latitude": 23.6560506,
+  "longitude": 57.881749
+ },
+ {
+  "name": "مركز شرطة بهلاء",
+  "kind": "police",
+  "latitude": 22.9927937,
+  "longitude": 57.3144398
+ },
+ {
+  "name": "مركز شرطة بوشر",
+  "kind": "police",
+  "latitude": 23.599351,
+  "longitude": 58.4436632
+ },
+ {
+  "name": "مركز شرطة تيبات",
+  "kind": "police",
+  "latitude": 26.0520687,
+  "longitude": 56.0876732
+ },
+ {
+  "name": "مركز شرطة جعلان بني بوعلي",
+  "kind": "police",
+  "latitude": 22.0324517,
+  "longitude": 59.3787524
+ },
+ {
+  "name": "مركز شرطة حبارى",
+  "kind": "police",
+  "latitude": 19.1041932,
+  "longitude": 56.170432
+ },
+ {
+  "name": "مركز شرطة حفيت",
+  "kind": "police",
+  "latitude": 24.0183965,
+  "longitude": 55.8485685
+ },
+ {
+  "name": "مركز شرطة روي",
+  "kind": "police",
+  "latitude": 23.5935662,
+  "longitude": 58.5450489
+ },
+ {
+  "name": "مركز شرطة روي",
+  "kind": "police",
+  "latitude": 23.6036106,
+  "longitude": 58.5373851
+ },
+ {
+  "name": "مركز شرطة سمائل",
+  "kind": "police",
+  "latitude": 23.307678,
+  "longitude": 57.9472616
+ },
+ {
+  "name": "مركز شرطة سناو",
+  "kind": "police",
+  "latitude": 22.520151,
+  "longitude": 58.027742
+ },
+ {
+  "name": "مركز شرطة سيح الرول",
+  "kind": "police",
+  "latitude": 21.4194199,
+  "longitude": 56.6989749
+ },
+ {
+  "name": "مركز شرطة شليم",
+  "kind": "police",
+  "latitude": 18.1041982,
+  "longitude": 55.639137
+ },
+ {
+  "name": "مركز شرطة شليم",
+  "kind": "police",
+  "latitude": 18.1067123,
+  "longitude": 55.6468315
+ },
+ {
+  "name": "مركز شرطة شناص",
+  "kind": "police",
+  "latitude": 24.7469898,
+  "longitude": 56.4291478
+ },
+ {
+  "name": "مركز شرطة شهب صعيب",
+  "kind": "police",
+  "latitude": 16.8277213,
+  "longitude": 53.4363726
+ },
+ {
+  "name": "مركز شرطة صحم",
+  "kind": "police",
+  "latitude": 24.1403923,
+  "longitude": 56.8746529
+ },
+ {
+  "name": "مركز شرطة صرفيت",
+  "kind": "police",
+  "latitude": 16.6720772,
+  "longitude": 53.1010812
+ },
+ {
+  "name": "مركز شرطة صور",
+  "kind": "police",
+  "latitude": 22.5757146,
+  "longitude": 59.526102
+ },
+ {
+  "name": "مركز شرطة ضنك",
+  "kind": "police",
+  "latitude": 23.548806,
+  "longitude": 56.2439284
+ },
+ {
+  "name": "مركز شرطة طاقة",
+  "kind": "police",
+  "latitude": 17.0377734,
+  "longitude": 54.3927738
+ },
+ {
+  "name": "مركز شرطة طوي عتير",
+  "kind": "police",
+  "latitude": 17.1058407,
+  "longitude": 54.5576591
+ },
+ {
+  "name": "مركز شرطة عبري",
+  "kind": "police",
+  "latitude": 23.213135,
+  "longitude": 56.4836726
+ },
+ {
+  "name": "مركز شرطة عوقد",
+  "kind": "police",
+  "latitude": 17.0131187,
+  "longitude": 54.0375137
+ },
+ {
+  "name": "مركز شرطة عوقد",
+  "kind": "police",
+  "latitude": 17.0155,
+  "longitude": 54.0377304
+ },
+ {
+  "name": "مركز شرطة عوقد للخدمات",
+  "kind": "police",
+  "latitude": 17.0159468,
+  "longitude": 54.0404653
+ },
+ {
+  "name": "مركز شرطة عُمان السلطانية بولاية محضة",
+  "kind": "police",
+  "latitude": 24.4055246,
+  "longitude": 55.9630059
+ },
+ {
+  "name": "مركز شرطة غدو",
+  "kind": "police",
+  "latitude": 17.1254578,
+  "longitude": 53.9953041
+ },
+ {
+  "name": "مركز شرطة قرن العلم",
+  "kind": "police",
+  "latitude": 21.301653,
+  "longitude": 57.1768429
+ },
+ {
+  "name": "مركز شرطة قريات",
+  "kind": "police",
+  "latitude": 23.2644446,
+  "longitude": 58.9026433
+ },
+ {
+  "name": "مركز شرطة كمزار",
+  "kind": "police",
+  "latitude": 26.3369389,
+  "longitude": 56.4122238
+ },
+ {
+  "name": "مركز شرطة لوى",
+  "kind": "police",
+  "latitude": 24.5318277,
+  "longitude": 56.5051015
+ },
+ {
+  "name": "مركز شرطة مجان",
+  "kind": "police",
+  "latitude": 24.4037284,
+  "longitude": 56.5792764
+ },
+ {
+  "name": "مركز شرطة محوت",
+  "kind": "police",
+  "latitude": 20.7824478,
+  "longitude": 58.2840233
+ },
+ {
+  "name": "مركز شرطة مخيزنه",
+  "kind": "police",
+  "latitude": 19.345196,
+  "longitude": 56.4160029
+ },
+ {
+  "name": "مركز شرطة مدحا",
+  "kind": "police",
+  "latitude": 25.2818069,
+  "longitude": 56.3335876
+ },
+ {
+  "name": "مركز شرطة مدحاء",
+  "kind": "police",
+  "latitude": 25.2995388,
+  "longitude": 56.3481581
+ },
+ {
+  "name": "مركز شرطة مرباط القديم",
+  "kind": "police",
+  "latitude": 16.9914192,
+  "longitude": 54.6943994
+ },
+ {
+  "name": "مركز شرطة مسقط",
+  "kind": "police",
+  "latitude": 23.6154932,
+  "longitude": 58.5911875
+ },
+ {
+  "name": "مركز شرطة مطرح",
+  "kind": "police",
+  "latitude": 23.6177563,
+  "longitude": 58.5631355
+ },
+ {
+  "name": "مركز شرطة مقشن",
+  "kind": "police",
+  "latitude": 19.5622605,
+  "longitude": 54.9190423
+ },
+ {
+  "name": "مركز شرطة منح",
+  "kind": "police",
+  "latitude": 22.7122887,
+  "longitude": 57.5796302
+ },
+ {
+  "name": "مركز شرطة نخل",
+  "kind": "police",
+  "latitude": 23.3840603,
+  "longitude": 57.7921138
+ },
+ {
+  "name": "مركز شرطة هرويل",
+  "kind": "police",
+  "latitude": 17.9060185,
+  "longitude": 54.7487224
+ },
+ {
+  "name": "مركز شرطة وادي الجزي",
+  "kind": "police",
+  "latitude": 24.2057648,
+  "longitude": 56.2243652
+ },
+ {
+  "name": "مركز شرطة وادي حريط",
+  "kind": "police",
+  "latitude": 17.2785943,
+  "longitude": 54.0856672
+ },
+ {
+  "name": "مركز شرطه وادي المعاول",
+  "kind": "police",
+  "latitude": 23.5323591,
+  "longitude": 57.8597009
+ },
+ {
+  "name": "مركز فحص المركبات سمائل",
+  "kind": "police",
+  "latitude": 23.3098836,
+  "longitude": 57.9451765
+ },
+ {
+  "name": "مركز قيادة شرطة محافظة شمال الباطنة",
+  "kind": "police",
+  "latitude": 23.5538542,
+  "longitude": 57.4855885
+ },
+ {
+  "name": "معسكر التدريب الأنصب قيادة شرطة المهام الخاصة",
+  "kind": "police",
+  "latitude": 23.5344701,
+  "longitude": 58.3363375
+ },
+ {
+  "name": "منفذ البريمي الحدودي",
+  "kind": "police",
+  "latitude": 24.2173239,
+  "longitude": 55.9628069
+ },
+ {
+  "name": "منفذ رملة خيلة الحدودي",
+  "kind": "police",
+  "latitude": 22.2333101,
+  "longitude": 55.5474011
+ },
+ {
+  "name": "وحدة شرطة الاحدث",
+  "kind": "police",
+  "latitude": 23.5738846,
+  "longitude": 58.6028244
+ },
+ {
+  "name": "وحدة شرطة المهام الخاصه",
+  "kind": "police",
+  "latitude": 24.2554079,
+  "longitude": 56.6851979
+ },
+ {
+  "name": "وحدة شرطة ثمريت",
+  "kind": "police",
+  "latitude": 17.6173095,
+  "longitude": 54.0358874
+ },
+ {
+  "name": "مستشفي الوقن",
+  "kind": "hospital",
+  "latitude": 23.6373046,
+  "longitude": 55.5664763
+ }
+]
